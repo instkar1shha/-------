@@ -224,7 +224,7 @@ const citySelect = document.getElementById("citySelect");
       }
     }
   }
-
+  
   function handleCityChange() {
     applyCityFilter();
     updateHomeByCity();
